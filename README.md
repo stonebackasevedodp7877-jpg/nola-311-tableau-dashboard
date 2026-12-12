@@ -3,7 +3,9 @@
 An interactive Tableau dashboard of **188,919 real New Orleans 311 service requests (2024-2025)**.
 It answers three questions a city manager would ask: *What do residents ask for? How fast does the city respond? Where is the backlog?*
 
-**Live dashboard:** _link will be added after publishing to Tableau Public_
+**Live dashboard:** [New Orleans 311 Service Requests, 2024-2025 on Tableau Public](https://public.tableau.com/app/profile/shuchen.meng/viz/NewOrleans311ServiceRequests2024-2025/NewOrleans311ServiceRequests2024-2025)
+
+The published version was built in Tableau Public's web editor from `data/nola311_tableau_web.xlsx`; every figure on it matches `results/kpi_check.txt`.
 
 ![Dashboard preview](dashboard/dashboard_preview.png)
 *Static preview drawn in Python with the same numbers. The interactive version is the Tableau workbook.*
