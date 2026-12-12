@@ -1,0 +1,5 @@
+# Full Tableau-ready CSV is 33 MB; rebuild it with python/prepare_tableau_data.py
+data/nola311_tableau.csv
+__pycache__/
+.DS_Store
+*.log
