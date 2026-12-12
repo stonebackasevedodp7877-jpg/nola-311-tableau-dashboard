@@ -1,0 +1,63 @@
+Rows                                         188,919
+Total requests                               188,919
+Requests 2024                                99,630
+Requests 2025                                89,289
+Median days to close (trusted close dates)   5.0
+Share still open                             8.1%
+Share duplicate                              7.2%
+Closed within 7 days (trusted close dates)   58.8%
+
+By Request Type Group: requests, median days, % open, % duplicate
+  Trash/Recycling              103,670      3.4    0.8%    2.9%
+  Other                         15,509      7.6   22.0%    2.9%
+  Abandoned Vehicles            15,426    115.9    1.2%    4.0%
+  Roads and Streets             13,257      4.6   23.8%   29.2%
+  Property Maintenance          12,427    440.2    7.1%    2.6%
+  Streetlights                  11,373    114.7   11.9%   28.0%
+  Drainage                       8,515     52.0   20.0%   15.4%
+  Tree Service                   4,848     99.0   25.2%   13.9%
+  Street and Traffic Signs       3,894     96.1   69.0%    2.6%
+
+By Council District: requests, median days, % open
+  A                             37,364      5.8    8.9%
+  B                             39,206      4.9    9.1%
+  C                             34,039      5.7    9.5%
+  D                             34,962      5.1    8.6%
+  E                             42,696      4.2    4.8%
+  Unknown                          652      1.9   34.4%
+
+By Outcome: requests
+  Resolved                     114,189   60.4%
+  Invalid / no action           16,781    8.9%
+  Still open                    15,389    8.1%
+  Referred elsewhere            14,930    7.9%
+  Duplicate                     13,517    7.2%
+  Closed, no result recorded     9,223    4.9%
+  Needs more information         4,864    2.6%
+  Unknown                           26    0.0%
+
+Requests by month
+  2024-01   6,683
+  2024-02   6,497
+  2024-03   8,472
+  2024-04   9,201
+  2024-05   9,347
+  2024-06   9,426
+  2024-07   9,571
+  2024-08   8,798
+  2024-09  10,336
+  2024-10   8,416
+  2024-11   6,444
+  2024-12   6,439
+  2025-01   7,231
+  2025-02   6,479
+  2025-03   7,773
+  2025-04   8,212
+  2025-05   8,327
+  2025-06   8,693
+  2025-07   8,836
+  2025-08   8,223
+  2025-09   7,391
+  2025-10   6,870
+  2025-11   5,677
+  2025-12   5,577
